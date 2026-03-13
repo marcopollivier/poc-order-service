@@ -1,4 +1,4 @@
-using MediatR;
+using OrderService.Infrastructure;
 
 namespace OrderService.Commands;
 

@@ -1,4 +1,4 @@
-using MediatR;
+using OrderService.Infrastructure;
 using OrderService.Models;
 using OrderService.Queries;
 

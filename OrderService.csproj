@@ -7,7 +7,9 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="MediatR" Version="14.1.0" />
+    <Compile Remove="OrderService.Tests\**" />
+    <Content Remove="OrderService.Tests\**" />
+    <None Remove="OrderService.Tests\**" />
   </ItemGroup>
 
 </Project>
